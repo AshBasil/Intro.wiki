@@ -1,4 +1,4 @@
-![](https://images.app.goo.gl/wWk2tp93xeF6tWi49)
+!image[](https://images.app.goo.gl/wWk2tp93xeF6tWi49)
 
 Hello
 
@@ -10,11 +10,11 @@ Genderfluid + Pansexual
 
 Venti And Kanade Irl
 
-[](https://images.app.goo.gl/wWk2tp93xeF6tWi49)
+!image[](https://images.app.goo.gl/wWk2tp93xeF6tWi49)
 
 I love Music, Animals, Nature, Ramen, Sleep, My husband, and ect
 
 Dni Weirdos, Creeps, Proshippers and comshippers,
 And Ships involving The Two Characters Above
 
-[](https://images.app.goo.gl/Xtwxk9RtPfumn2mP8)
+!image[](https://images.app.goo.gl/Xtwxk9RtPfumn2mP8)
